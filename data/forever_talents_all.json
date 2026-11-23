@@ -1478,33 +1478,18 @@
             }
           },
           {
-            "id": 105977,
+            "id": 113636,
             "row": 3,
             "col": 1,
-            "icon": "ability_whirlwind",
-            "name": "Raging Blows",
-            "ranks": [
-              null
-            ],
-            "requires": [],
-            "descriptions": {
-              "1": "Causes your Whirlwind to also strike with your off-hand weapon, and reduces the Rage cost of your Cleave ability by 2."
-            }
-          },
-          {
-            "id": 990201,
-            "row": 3,
-            "col": 2,
-            "icon": "ability_racial_bloodrage",
+            "icon": "inv_misc_questionmark",
             "name": "Reckless Swings",
             "ranks": [
               null
             ],
             "requires": [],
             "descriptions": {
-              "1": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec. Costs 25% of base health. 15 sec cooldown."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Your next X melee attacks generate X additional Rage. Lasts X."
+            }
           },
           {
             "id": 105932,
@@ -1590,9 +1575,25 @@
             }
           },
           {
-            "id": 105928,
+            "id": 105977,
             "row": 5,
             "col": 0,
+            "icon": "ability_whirlwind",
+            "name": "Improved Whirlwind",
+            "ranks": [
+              null,
+              null
+            ],
+            "requires": [],
+            "descriptions": {
+              "1": "Reduces the cooldown of your Whirlwind ability by X sec and increases the damage it deals to the closest enemy by X%.",
+              "2": "Reduces the cooldown of your Whirlwind ability by X sec and increases the damage it deals to the closest enemy by X%."
+            }
+          },
+          {
+            "id": 105928,
+            "row": 5,
+            "col": 2,
             "icon": "ability_ghoulfrenzy",
             "name": "Flurry",
             "ranks": [
@@ -1606,23 +1607,6 @@
               "2": "Increases your attack speed by 20% for your next 3 swings after dealing a melee critical strike.",
               "3": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike."
             }
-          },
-          {
-            "id": 990202,
-            "row": 5,
-            "col": 2,
-            "icon": "ability_whirlwind",
-            "name": "Improved Whirlwind",
-            "ranks": [
-              null,
-              null
-            ],
-            "requires": [],
-            "descriptions": {
-              "1": "Reduces the cooldown of your Whirlwind ability by 1 sec and increases the damage it deals to the closest enemy by 15%.",
-              "2": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
           },
           {
             "id": 105930,
@@ -2094,10 +2078,10 @@
             }
           },
           {
-            "id": 105718,
+            "id": 105720,
             "row": 2,
             "col": 0,
-            "icon": "spell_nature_earthbindtotem",
+            "icon": "inv_misc_questionmark",
             "name": "Vigor",
             "ranks": [
               null,
@@ -2105,24 +2089,23 @@
             ],
             "requires": [],
             "descriptions": {
-              "1": "Increases your maximum Energy by 5.",
-              "2": "Increases your maximum Energy by 10."
+              "1": "Increases your maximum Energy by X.",
+              "2": "Increases your maximum Energy by X."
             }
           },
           {
-            "id": 990101,
+            "id": 105718,
             "row": 2,
             "col": 1,
-            "icon": "ability_rogue_rupture",
+            "icon": "spell_nature_earthbindtotem",
             "name": "Blood Splatter",
             "ranks": [
               null
             ],
             "requires": [],
             "descriptions": {
-              "1": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Increases the duration of your Rupture ability by X sec and your Garrote ability by X sec."
+            }
           },
           {
             "id": 105716,
@@ -2204,10 +2187,10 @@
             }
           },
           {
-            "id": 105759,
+            "id": 113633,
             "row": 4,
             "col": 0,
-            "icon": "ability_warrior_decisivestrike",
+            "icon": "inv_misc_questionmark",
             "name": "Relentless Strikes",
             "ranks": [
               null,
@@ -2218,11 +2201,11 @@
             ],
             "requires": [],
             "descriptions": {
-              "1": "Your finishing moves have a 4% chance per combo point to restore 25 Energy.",
-              "2": "Your finishing moves have a 8% chance per combo point to restore 25 Energy.",
-              "3": "Your finishing moves have a 12% chance per combo point to restore 25 Energy.",
-              "4": "Your finishing moves have a 16% chance per combo point to restore 25 Energy.",
-              "5": "Your finishing moves have a 20% chance per combo point to restore 25 Energy."
+              "1": "Your finishing moves have a X% chance per Combo Point to restore X Energy.",
+              "2": "Your finishing moves have a X% chance per Combo Point to restore X Energy.",
+              "3": "Your finishing moves have a X% chance per Combo Point to restore X Energy.",
+              "4": "Your finishing moves have a X% chance per Combo Point to restore X Energy.",
+              "5": "Your finishing moves have a X% chance per Combo Point to restore X Energy."
             }
           },
           {
@@ -2282,7 +2265,12 @@
             "ranks": [
               null
             ],
-            "requires": [],
+            "requires": [
+              {
+                "id": 105712,
+                "qty": 1
+              }
+            ],
             "descriptions": {
               "1": "Instantly attacks with both weapons for 75% weapon damage plus an additional 13 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
             }
@@ -2456,10 +2444,10 @@
             }
           },
           {
-            "id": 990102,
+            "id": 105759,
             "row": 2,
-            "col": 2,
-            "icon": "ability_rogue_slicedice",
+            "col": 3,
+            "icon": "inv_misc_questionmark",
             "name": "Composure",
             "ranks": [
               null,
@@ -2467,10 +2455,9 @@
             ],
             "requires": [],
             "descriptions": {
-              "1": "Increases the Energy cost reduction of your Poised ability by 5.",
-              "2": "Increases the Energy cost reduction of your Poised ability by 10."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Increases the Energy cost reduction of your Poised ability by X.",
+              "2": "Increases the Energy cost reduction of your Poised ability by X."
+            }
           },
           {
             "id": 105733,
@@ -2512,7 +2499,12 @@
               null,
               null
             ],
-            "requires": [],
+            "requires": [
+              {
+                "id": 105737,
+                "qty": 3
+              }
+            ],
             "descriptions": {
               "1": "Reduces the chance for your attacks to be Dodged or Parried by 1%.",
               "2": "Reduces the chance for your attacks to be Dodged or Parried by 2%."
@@ -2537,6 +2529,22 @@
             }
           },
           {
+            "id": 113635,
+            "row": 4,
+            "col": 0,
+            "icon": "inv_misc_questionmark",
+            "name": "Dual Wield Specialization",
+            "ranks": [
+              null,
+              null
+            ],
+            "requires": [],
+            "descriptions": {
+              "1": "Increases the damage done by your off-hand weapon by X%.",
+              "2": "Increases the damage done by your off-hand weapon by X%."
+            }
+          },
+          {
             "id": 105728,
             "row": 4,
             "col": 1,
@@ -2551,30 +2559,9 @@
             }
           },
           {
-            "id": 105740,
-            "row": 4,
-            "col": 2,
-            "icon": "ability_dualwield",
-            "name": "Dual Wield Specialization",
-            "ranks": [
-              null,
-              null
-            ],
-            "requires": [
-              {
-                "id": 105737,
-                "qty": 3
-              }
-            ],
-            "descriptions": {
-              "1": "Increases the damage done by your off-hand weapon by 25%.",
-              "2": "Increases the damage done by your off-hand weapon by 50%."
-            }
-          },
-          {
             "id": 105727,
             "row": 4,
-            "col": 3,
+            "col": 2,
             "icon": "inv_sword_27",
             "name": "Hack and Slash",
             "ranks": [
@@ -2594,9 +2581,9 @@
             }
           },
           {
-            "id": 990103,
+            "id": 105740,
             "row": 5,
-            "col": 1,
+            "col": 2,
             "icon": "ability_dualwield",
             "name": "Flash of Steel",
             "ranks": [
@@ -2608,13 +2595,12 @@
             ],
             "requires": [],
             "descriptions": {
-              "1": "Increases the Energy generated by your Shank ability by 3 and reduces its cooldown by 0.4 sec.",
-              "2": "Increases the Energy generated by your Shank ability by 6 and reduces its cooldown by 0.8 sec.",
-              "3": "Increases the Energy generated by your Shank ability by 9 and reduces its cooldown by 1.2 sec.",
-              "4": "Increases the Energy generated by your Shank ability by 12 and reduces its cooldown by 1.6 sec.",
-              "5": "Increases the Energy generated by your Shank ability by 15 and reduces its cooldown by 2.0 sec."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Increases the Energy generated by your Shank ability by X and reduces its cooldown by X.1 sec.",
+              "2": "Increases the Energy generated by your Shank ability by X and reduces its cooldown by X.1 sec.",
+              "3": "Increases the Energy generated by your Shank ability by X and reduces its cooldown by X.1 sec.",
+              "4": "Increases the Energy generated by your Shank ability by X and reduces its cooldown by X.1 sec.",
+              "5": "Increases the Energy generated by your Shank ability by X and reduces its cooldown by X.1 sec."
+            }
           },
           {
             "id": 105724,
@@ -2701,9 +2687,25 @@
             }
           },
           {
-            "id": 105756,
+            "id": 105745,
             "row": 1,
             "col": 0,
+            "icon": "spell_shadow_summonsuccubus",
+            "name": "Dirty Deeds",
+            "ranks": [
+              null,
+              null
+            ],
+            "requires": [],
+            "descriptions": {
+              "1": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 10, and your Garrote ability no longer requires you to be behind your target.",
+              "2": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target."
+            }
+          },
+          {
+            "id": 105756,
+            "row": 1,
+            "col": 1,
             "icon": "ability_stealth",
             "name": "Camouflage",
             "ranks": [
@@ -2721,41 +2723,9 @@
             }
           },
           {
-            "id": 105745,
-            "row": 1,
-            "col": 1,
-            "icon": "spell_shadow_summonsuccubus",
-            "name": "Dirty Deeds",
-            "ranks": [
-              null,
-              null
-            ],
-            "requires": [],
-            "descriptions": {
-              "1": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 10, and your Garrote ability no longer requires you to be behind your target.",
-              "2": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target."
-            }
-          },
-          {
-            "id": 105757,
-            "row": 1,
-            "col": 2,
-            "icon": "ability_sap",
-            "name": "Dirty Tricks",
-            "ranks": [
-              null,
-              null
-            ],
-            "requires": [],
-            "descriptions": {
-              "1": "Reduces the Energy cost of your Sap and Blind abilities by 25%.",
-              "2": "Reduces the Energy cost of your Sap and Blind abilities by 50%."
-            }
-          },
-          {
             "id": 105749,
             "row": 1,
-            "col": 3,
+            "col": 2,
             "icon": "ability_rogue_ambush",
             "name": "Improved Ambush",
             "ranks": [
@@ -2768,6 +2738,22 @@
               "1": "Increases the critical strike chance of your Ambush ability by 15%.",
               "2": "Increases the critical strike chance of your Ambush ability by 30%.",
               "3": "Increases the critical strike chance of your Ambush ability by 45%."
+            }
+          },
+          {
+            "id": 105757,
+            "row": 1,
+            "col": 3,
+            "icon": "ability_sap",
+            "name": "Dirty Tricks",
+            "ranks": [
+              null,
+              null
+            ],
+            "requires": [],
+            "descriptions": {
+              "1": "Reduces the Energy cost of your Sap and Blind abilities by 25%.",
+              "2": "Reduces the Energy cost of your Sap and Blind abilities by 50%."
             }
           },
           {
@@ -2851,21 +2837,25 @@
             }
           },
           {
-            "id": 990104,
+            "id": 110867,
             "row": 3,
-            "col": 2,
-            "icon": "ability_rogue_sprint",
+            "col": 3,
+            "icon": "inv_misc_questionmark",
             "name": "Quick Getaway",
             "ranks": [
               null,
               null
             ],
-            "requires": [],
+            "requires": [
+              {
+                "id": 105757,
+                "qty": 2
+              }
+            ],
             "descriptions": {
-              "1": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 15% for 3 sec after sapping a target.",
-              "2": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after sapping a target."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Increases the maximum number of targets you may have Sapped by X, and increases your movement speed by X% for X after Sapping a target.",
+              "2": "Increases the maximum number of targets you may have Sapped by X, and increases your movement speed by X% for X after Sapping a target."
+            }
           },
           {
             "id": 105747,
@@ -2917,10 +2907,10 @@
             }
           },
           {
-            "id": 990105,
+            "id": 105750,
             "row": 5,
-            "col": 1,
-            "icon": "ability_kick",
+            "col": 2,
+            "icon": "inv_misc_questionmark",
             "name": "Boot Knife",
             "ranks": [
               null,
@@ -2931,33 +2921,31 @@
             ],
             "requires": [],
             "descriptions": {
-              "1": "Gives your Shank ability a 20% chance to add 2 combo points to the target.",
-              "2": "Gives your Shank ability a 40% chance to add 2 combo points to the target.",
-              "3": "Gives your Shank ability a 60% chance to add 2 combo points to the target.",
-              "4": "Gives your Shank ability a 80% chance to add 2 combo points to the target.",
-              "5": "Gives your Shank ability a 100% chance to add 2 combo points to the target."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Grants your Shank ability a X% chance to add X Combo Points to the target.",
+              "2": "Grants your Shank ability a X% chance to add X Combo Points to the target.",
+              "3": "Grants your Shank ability a X% chance to add X Combo Points to the target.",
+              "4": "Grants your Shank ability a X% chance to add X Combo Points to the target.",
+              "5": "Grants your Shank ability a X% chance to add X Combo Points to the target."
+            }
           },
           {
-            "id": 990106,
+            "id": 110866,
             "row": 6,
             "col": 1,
-            "icon": "ability_rogue_feigndeath",
+            "icon": "inv_misc_questionmark",
             "name": "Death Mark",
             "ranks": [
               null
             ],
             "requires": [
               {
-                "id": 990105,
-                "qty": 5
+                "id": 105746,
+                "qty": 1
               }
             ],
             "descriptions": {
-              "1": "Finishing move that marks the target for 6 sec, storing a portion of the damage dealt by your attacks per combo point. Garrote and Rupture damage is stored at twice the rate. When the mark expires the stored damage is dealt, up to a maximum increased by Attack Power and critical strike chance. 25 Energy, 10 sec cooldown."
-            },
-            "provisional": "Nov 3 development notes; not yet in the client talent data (provisional id)."
+              "1": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After X, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n   1 point  : X% stored, X damage cap\n   2 points: X% stored, X damage cap\n   3 points: X% stored, X damage cap\n   4 points: X% stored, X damage cap\n   5 points: X% stored, X damage cap"
+            }
           }
         ]
       }
@@ -4355,7 +4343,7 @@
           {
             "id": 104751,
             "row": 1,
-            "col": 3,
+            "col": 2,
             "icon": "spell_nature_lightningshield",
             "name": "Improved Lightning Shield",
             "ranks": [

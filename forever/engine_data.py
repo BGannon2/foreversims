@@ -558,7 +558,7 @@ TALENT_EFFECTS = {
     "105948": {"flag:two_hand_spec": 0.02}, "105951": {"flag:anger_management": 1}, "105949": {"flag:spearing_strike": 1},
     "105944": {"flag:weaponmaster": 0.01}, "105941": {"flag:mortal_strike": 1}, "105952": {"crit_ability:Overpower": 25},
     # Warrior Fury
-    "105939": {"melee_crit": 1}, "105937": {"flag:unbridled_wrath": 0.12}, "105933": {"flag:dw_damage": 0.05, "flag:dw_rage": 0.10}, "105953": {"dw_hit": 10 / 3}, "105977": {"cost:Whirlwind": -3, "cost:Cleave": -3},
+    "105939": {"melee_crit": 1}, "105937": {"flag:unbridled_wrath": 0.12}, "105933": {"flag:dw_damage": 0.05, "flag:dw_rage": 0.10}, "105953": {"dw_hit": 10 / 3}, 
     "105931": {"flag:enrage": 0.02}, "105932": {"cost:Execute": -2.5}, "105927": {"flag:death_wish": 1}, "105928": {"flag:flurry": 0.10}, "105930": {"flag:bloodthirst": 1},
     # Warrior Protection
     "105976": {"block": 1, "flag:shield_spec_rage": 0.20},
@@ -630,12 +630,12 @@ TALENT_EFFECTS = {
     "105706": {"cost_pct:Holy Shock (heal)": -0.02},
     "105703": {"melee_crit": 2, "spell_crit": 2},  # Conviction: 2/4/6% crit with all spells and attacks (Nov 3 notes)
     # Rogue Assassination
-    "105722": {"melee_crit": 1}, "105739": {"flag:snd_duration": 0.15}, "105759": {"flag:relentless_strikes": 0.04}, "105716": {"crit_dmg_builder": 0.06},
-    "105714": {"flag:poison_damage": 0.04}, "105715": {"flag:cold_blood": 1}, "105713": {"flag:poison_chance": 0.02}, "105718": {"flag:max_energy": 5}, "105710": {"flag:seal_fate": 0.3333}, "105721": {"flag:ruthlessness": 0.20},
+    "105722": {"melee_crit": 1}, "105739": {"flag:snd_duration": 0.15}, "113633": {"flag:relentless_strikes": 0.04}, "105716": {"crit_dmg_builder": 0.06},
+    "105714": {"flag:poison_damage": 0.04}, "105715": {"flag:cold_blood": 1}, "105713": {"flag:poison_chance": 0.02}, "105720": {"flag:max_energy": 5}, "105710": {"flag:seal_fate": 0.3333}, "105721": {"flag:ruthlessness": 0.20},
     "105709": {"flag:mutilate": 1}, "105712": {"flag:venom": 1},
     # Rogue Combat
-    "105708": {"dmg_ability:Eviscerate": 0.0667}, "105741": {"cost:Sinister Strike": -2.5}, "105719": {"crit_ability:Backstab": 10}, "105737": {"hit": 1}, "108100": {"flag:restless_blades": 1},
-    "105740": {"flag:dw_damage": 0.25}, "105728": {"flag:blade_flurry": 1}, "105727": {"flag:hack_and_slash": 0.01}, "105726": {"flag:expertise": 1},
+    "105708": {"dmg_ability:Eviscerate": 0.0667}, "105741": {"cost:Sinister Strike": -2.5}, "105719": {"crit_ability:Backstab": 10}, "105737": {"hit": 1}, "108100": {"cost:Eviscerate": -15},
+    "113635": {"flag:dw_damage": 0.25}, "105728": {"flag:blade_flurry": 1}, "105727": {"flag:hack_and_slash": 0.01}, "105726": {"flag:expertise": 1},
     "105730": {"dmg_ability:Sinister Strike": 0.05, "dmg_ability:Eviscerate": 0.05}, "105724": {"flag:adrenaline_rush": 1},
     # Rogue Subtlety
     "105760": {"dmg_ability:Backstab": 0.04, "dmg_ability:Mutilate": 0.04, "dmg_ability:Ambush": 0.04, "dmg_ability:Garrote": 0.04}, "105752": {"flag:armor_pen_pct": 0.03, "dmg_ability:Rupture": 0.10}, "105748": {"flag:hemorrhage": 1},
@@ -648,7 +648,7 @@ TALENT_EFFECTS = {
     # Shaman Enhancement
     "104753": {"melee_crit": 1, "spell_crit": 1}, "104756": {"stat_pct:intellect": 0.02}, "104755": {"ap_from_int": 0.3333}, "104750": {"flag:elemental_weapons": 0.1333},
     "104749": {"cost_pct:Earth Shock": -0.45, "cost_pct:Flame Shock": -0.45}, "104747": {"flag:flurry": 0.06}, "104743": {"flag:stormstrike": 1}, "104744": {"sp_from_int": 0.15},
-    "104742": {"flag:improved_stormstrike": 0.5}, "104741": {"flag:maelstrom_weapon": 0.04}, "104740": {"flag:rage_of_the_farseer": 1},
+    "104742": {"flag:improved_stormstrike": 0.5}, "104741": {"flag:maelstrom_weapon": 1}, "104740": {"flag:rage_of_the_farseer": 1},
     # Warlock Affliction
     "105925": {"spell_hit": 1, "threat_mult": -0.04}, "105924": {"cast:Corruption": -0.4, "dmg_ability:Corruption": 0.02}, "105923": {},
     "105920": {"flag:improved_drains": 0.02}, "105919": {"dmg_ability:Curse of Agony": 0.05}, "105917": {"crit_dmg_periodic": 0.333}, "110876": {"crit_school:shadow": 1},
@@ -661,18 +661,18 @@ TALENT_EFFECTS = {
     "105886": {"flag:aftermath": 0.10}, "105883": {"crit_dmg_destruction": 0.20}, "105884": {"flag:shadowburn": 1}, "105879": {"crit_ability:Searing Pain": 3.333, "dmg_destruction": 0.0333},
     "105880": {"flag:conflagrate": 1}, "105877": {"crit_ability:Conflagrate": 8.333}, "105875": {"flag:shadow_and_flame": 0.04}, "105874": {"flag:incinerate": 1},
     "110524": {"flag:bloodthrill": 0.10},
-    "990201": {"flag:reckless_swings": 1},
-    "990202": {"cooldown:Whirlwind": -1, "flag:improved_whirlwind": 0.15},
+    "113636": {"flag:reckless_swings": 1},
+    "105977": {"cooldown:Whirlwind": -1, "flag:improved_whirlwind": 0.15},
     "104958": {"stat_pct:intellect": 0.02, "flag:hotw_cat_str": 0.02, "flag:hotw_bear_sta": 0.04},
     "104920": {"flag:spirit_while_casting": 0.1667},
     "105809": {"flag:missile_barrage": 1},
     "105762": {"flag:ice_barrier": 1},
     "113631": {"crit_ability:Holy Shock (heal)": 15},
-    "990101": {"flag:blood_splatter": 3},
-    "990102": {"flag:composure": 5},
-    "990103": {"flag:shank_energy": 3, "cooldown:Shank": -0.4},
-    "990105": {"flag:boot_knife": 0.20},
-    "990106": {"flag:death_mark": 1},
+    "105718": {"flag:blood_splatter": 3},
+    "105759": {"flag:composure": 5},
+    "105740": {"flag:shank_energy": 3, "cooldown:Shank": -0.4},
+    "105750": {"flag:boot_knife": 0.20},
+    "110866": {"flag:death_mark": 1},
 }
 
 # Abilities whose availability requires a talent flag.
@@ -695,7 +695,7 @@ DEFAULT_BUILDS = {
     # previous defaults where the talents survived). data/spec_talents.json, written by
     # tools/optimize_talents.py --specs, replaces them with sim-optimized builds.
     "warrior-arms": {"105933": 5, "105937": 5, "105938": 5, "105939": 5, "105941": 1, "105944": 5, "105945": 1, "105947": 2, "105948": 3, "105949": 1, "105950": 3, "105951": 1, "105952": 2, "105954": 3, "105956": 3, "105957": 1, "105958": 3, "110524": 2},
-    "warrior-fury": {"105927": 1, "105928": 3, "105930": 1, "105931": 5, "105932": 2, "105933": 5, "105937": 5, "105939": 5, "105947": 2, "105950": 3, "105951": 1, "105952": 2, "105953": 3, "105954": 3, "105956": 3, "105958": 3, "105977": 1, "990201": 1, "990202": 2},
+    "warrior-fury": {"105974": 1, "105927": 1, "105928": 3, "105930": 1, "105931": 5, "105932": 2, "105933": 5, "105937": 5, "105939": 5, "105947": 2, "105950": 3, "105951": 1, "105952": 2, "105953": 3, "105954": 3, "105956": 3, "105958": 3, "113636": 1, "105977": 2},
     "warrior-protection": {"105954": 3, "105956": 3, "105958": 3, "105959": 1, "105961": 3, "105962": 5, "105965": 1, "105968": 3, "105969": 3, "105970": 1, "105971": 2, "105972": 3, "105974": 2, "105975": 5, "105976": 5, "110856": 3, "113570": 5},
     "druid-balance": {"104923": 5, "104924": 5, "104925": 3, "104927": 2, "104929": 2, "104930": 1, "104931": 2, "104932": 5, "104933": 5, "104934": 1, "104935": 3, "104936": 5, "104937": 1, "104938": 5, "104939": 5, "104942": 1},
     "druid-feral-dps": {"104923": 5, "104924": 5, "104927": 2, "104929": 2, "104931": 2, "104938": 5, "104939": 2, "104940": 3, "104943": 2, "104945": 3, "104946": 2, "104947": 2, "104948": 2, "104949": 1, "104950": 1, "104951": 1, "104952": 3, "104953": 5, "104955": 1, "104956": 1, "113563": 1},
@@ -711,9 +711,9 @@ DEFAULT_BUILDS = {
     "paladin-holy": {"105320": 1, "105321": 5, "105323": 1, "105324": 2, "105325": 1, "105327": 2, "105329": 5, "105330": 1, "105332": 5, "105333": 3, "105335": 5, "105703": 3, "105704": 2, "105705": 2, "105706": 5, "110871": 2, "110872": 2, "110873": 2, "113631": 2},
     "priest-holy": {"105837": 5, "105841": 3, "105842": 3, "105843": 3, "105844": 1, "105849": 5, "105851": 1, "105852": 3, "105853": 5, "105854": 1, "105855": 1, "105856": 1, "105858": 3, "105859": 1, "105863": 5, "105866": 3, "105867": 2, "110855": 5},
     "priest-shadow": {"105817": 1, "105818": 5, "105820": 1, "105821": 3, "105823": 1, "105825": 2, "105826": 1, "105830": 2, "105831": 5, "105833": 5, "105837": 5, "105842": 3, "105843": 3, "105849": 5, "105850": 2, "110851": 5, "110854": 2},
-    "rogue-assassination": {"105708": 3, "105709": 1, "105710": 3, "105712": 1, "105713": 5, "105714": 5, "105715": 1, "105716": 2, "105718": 2, "105719": 2, "105721": 3, "105722": 5, "105737": 3, "105739": 3, "105741": 2, "105759": 5, "105760": 2, "990101": 1, "990102": 2},
-    "rogue-combat": {"105708": 3, "105716": 2, "105719": 3, "105721": 3, "105722": 5, "105723": 1, "105724": 1, "105726": 2, "105727": 5, "105728": 1, "105730": 3, "105736": 2, "105737": 3, "105738": 2, "105739": 3, "105740": 2, "105741": 2, "108100": 1, "990102": 2, "990103": 5},
-    "rogue-subtlety": {"105716": 2, "105721": 3, "105722": 5, "105723": 1, "105739": 3, "105743": 1, "105745": 2, "105746": 1, "105748": 1, "105749": 3, "105751": 3, "105752": 3, "105754": 1, "105755": 3, "105756": 3, "105757": 2, "105760": 5, "105761": 3, "990105": 5, "990106": 1},
+    "rogue-assassination": {"105708": 3, "105709": 1, "105710": 3, "105712": 1, "105713": 5, "105714": 5, "105715": 1, "105716": 2, "105720": 2, "105719": 2, "105721": 3, "105722": 5, "105737": 3, "105739": 3, "105741": 2, "113633": 5, "105760": 2, "105718": 1, "105759": 2},
+    "rogue-combat": {"105708": 3, "105716": 2, "105719": 3, "105721": 3, "105722": 5, "105723": 1, "105724": 1, "105726": 2, "105727": 5, "105728": 1, "105730": 3, "105736": 2, "105737": 3, "105738": 2, "105739": 3, "113635": 2, "105741": 2, "108100": 1, "105759": 2, "105740": 5},
+    "rogue-subtlety": {"105716": 2, "105721": 3, "105722": 5, "105723": 1, "105739": 3, "105743": 1, "105745": 2, "105746": 1, "105748": 1, "105749": 3, "105751": 3, "105752": 3, "105754": 1, "105755": 3, "105756": 3, "105757": 2, "105760": 5, "105761": 3, "105750": 5, "110866": 1},
     "shaman-elemental": {"104747": 3, "104749": 1, "104750": 3, "104753": 5, "104755": 3, "104756": 5, "104758": 1, "104759": 3, "104760": 1, "104766": 5, "104767": 4, "104768": 1, "104770": 3, "104771": 3, "104772": 5, "104773": 5},
     "shaman-enhancement": {"104740": 1, "104741": 5, "104742": 2, "104743": 1, "104744": 2, "104747": 5, "104749": 1, "104750": 3, "104753": 5, "104755": 3, "104756": 5, "104767": 5, "104770": 3, "104772": 5, "104773": 5},
     "warlock-affliction": {"105883": 5, "105886": 2, "105887": 3, "105888": 5, "105889": 5, "105909": 1, "105910": 5, "105912": 1, "105914": 2, "105917": 3, "105919": 1, "105920": 3, "105924": 5, "105925": 5, "110876": 5},
@@ -966,12 +966,8 @@ TALENT_RANK_EFFECTS = {tid: entry["fields"] for tid, entry in _wago["talents"].i
 TALENT_RANK_EFFECTS["105852"] = {"heal_pct": [0.03, 0.07, 0.10]}  # Spiritual Healing (client description)
 # Nov 3 development notes, ahead of the client talent curves.
 TALENT_RANK_EFFECTS.update({
-    "105716": {"crit_dmg_builder": [0.10, 0.20]},  # Lethality: 2 ranks
     "105708": {"dmg_ability:Eviscerate": [0.07, 0.13, 0.20], "flag:coup_de_grace": [0.07, 0.13, 0.20]},  # Coup de Grace
     "105741": {"cost:Sinister Strike": [-3.0, -5.0], "cost:Hemorrhage": [-3.0, -5.0]},  # Efficient Strikes
-    "104759": {"flag:lightning_overload": [0.10, 0.20, 0.30]},  # Lightning Overload
-    "104755": {"ap_from_int": [0.50, 1.00, 1.50]},  # Mental Dexterity
-    "105001": {"dmg_ability:Multi-Shot": [0.05, 0.10, 0.15], "dmg_ability:Aimed Shot": [0.05, 0.10, 0.15], "dmg_ability:Volley": [0.05, 0.10, 0.15]},  # Barrage
     "110856": {"flag:defiance": [0.07, 0.13, 0.20]},  # Defiance
 })
 for _name, _record in _wago.get("pet_spells", {}).items():  # hunter pet spenders
@@ -1000,34 +996,30 @@ for _name, _record in _wago["spells"].items():
 # ---------------------------------------------------------------------------
 NOV3_SOURCE = "Nov 3 WoW Forever development notes (client 1.60.1.70753 still has the earlier value)"
 NOV3_ABILITIES = {
-    # Druid: Shred 155% -> 200% weapon damage, Claw 110% -> 140%, Starfire base damage +~40%.
+    # Druid: Shred 200% weapon damage, Claw 140% (client 1.60.1.71037 weapon-percent effects; the
+    # reviewed Wago fields cover only the flat bonus).
     "Shred": {"weapon.mult": 2.00},
     "Claw": {"weapon.mult": 1.40},
-    "Starfire": {"base": (489.9, 576.9)},
-    # Hunter: Aimed Shot bonus +~110%, Arcane Shot base +~30% and 15% ranged AP (was 10%), Serpent
-    # Sting base +~20% and 5% ranged AP per tick (was 3%).
-    "Aimed Shot": {"weapon.flat": 349.0},
-    "Arcane Shot": {"base": (282.0, 282.0), "rap_coeff": 0.15},
-    "Serpent Sting": {"tick": 133.0, "dot_rap_coeff": 0.05},
+    # Hunter: 15% ranged AP on Arcane Shot (was 10%) and 5% per Serpent Sting tick (was 3%); the
+    # base damage itself now comes from the client.
+    "Arcane Shot": {"rap_coeff": 0.15},
+    "Serpent Sting": {"dot_rap_coeff": 0.05},
     # Mage: Ice Lance has an 8 sec cooldown shared with Fire Blast.
     "Ice Lance": {"shared_cd": "fire_ice"},
     "Fire Blast": {"shared_cd": "fire_ice"},
-    # Rogue: Mutilate 90% weapon damage (was 75%); the larger flat bonus isn't published.
+    # Rogue: Mutilate 90% weapon damage (client 1.60.1.71037 spell 1241586; the +88 flat bonus is a reviewed field).
     "Mutilate": {"weapon.mult": 0.90},
-    # Shaman: Lightning Bolt max rank +80% base damage; Chain Lightning 2.5 sec cast, 145% of
-    # Lightning Bolt's base damage on the primary target, 225% of its mana cost; shocks back to
-    # Classic Era base damage; Stormstrike 150% normalized weapon damage on a 6 sec cooldown;
-    # Riptide 40% cheaper, 12 sec cooldown and healing over time only.
-    "Lightning Bolt": {"base": (333.0, 373.0)},
-    "Chain Lightning": {"cast": 2.5, "base": (483.0, 541.0), "cost": 495.0},
-    "Earth Shock": {"base": (517.0, 545.0)},
+    # Shaman: Lightning Bolt and Chain Lightning base damage at level 60 (client 1.60.1.71037:
+    # BasePoints 353 / 510 plus per-level growth; the reviewed fields cover cast, cost and coefficient).
+    # Stormstrike stays at the notes' 150% normalized weapon damage on a 6 sec cooldown: client
+    # 1.60.1.71037 still has 100% on 8 sec, so this may be server-side (unconfirmed).
+    "Lightning Bolt": {"base": (342.3, 380.5)},
+    "Chain Lightning": {"base": (494.9, 551.5)},
     "Flame Shock": {"base": (292.0, 292.0), "tick": 80.0},
     "Stormstrike": {"weapon.mult": 1.5, "weapon.normalized": True, "cooldown": 6},
     "Riptide": {"kind": "hot", "cost": 231.0, "cooldown": 12},
     # Druid Restoration: Wild Growth now has a 3 sec cast.
     "Wild Growth": {"cast": 3.0},
-    # Warlock: Wrack's spell-damage coefficient doubled and level-60 base damage 36 -> 86 per second.
-    "Wrack": {"tick": 86.0, "dot_coeff": 0.286},
     # Druid: Shifting Power's cooldown is 8 sec in client 1.60.1.70753 (was 16).
     "Shifting Power": {"cooldown": 8},
 }

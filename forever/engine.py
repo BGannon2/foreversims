@@ -1082,7 +1082,8 @@ class Iteration:
             self.deal("Dragonbreath Chili", rng.uniform(60, 90), "fire", "spell", outcome="hit")
         if c.flag("expose_prey") and rng.random() < c.flag("expose_prey"):
             self.add_buff("Mongoose Bite Ready", 5)
-        if c.flag("maelstrom_weapon") and not is_extra and rng.random() < 0.40:  # doubled in the Nov 3 notes
+        # Maelstrom Weapon (client 1.60.1.71037, spell 408498): 6/7/8/9/10 procs per minute by rank.
+        if c.flag("maelstrom_weapon") and not is_extra and rng.random() < speed * (5 + c.flag("maelstrom_weapon")) / 60:
             self.add_buff("Maelstrom Weapon", 30, stacks_max=5)
         # Flurry
         if self.flurry > 0 and white: self.flurry -= 1
@@ -1438,7 +1439,7 @@ class Iteration:
             b = self.buffs.get("Maelstrom Weapon")
             stacks = b["stacks"] if b and b["until"] > self.t else 0
             if stacks > 0:
-                reduction = min(1.0, c.flag("maelstrom_weapon") * stacks)
+                reduction = min(1.0, 0.20 * stacks)  # 20% per stack (spell 408505)
                 cast *= max(0.0, 1 - reduction)
                 cost *= max(0.0, 1 - reduction)
                 self.buffs.pop("Maelstrom Weapon", None)
@@ -1645,7 +1646,7 @@ class Iteration:
             base = rng.uniform(*a["base"]) + (sp + self.max_mana * a.get("sp_from_max_mana", 0)) * a.get("coeff", 0) + (self.ap(ranged=True) * a["rap_coeff"] if a.get("rap_coeff") else 0)
             base *= a.get("direct_mult", 1.0)
             if name == "Chain Lightning": bounce = 0.7 + c.mod("chain_lightning_bounce"); base *= 1 + bounce * (c.targets > 1) + bounce * bounce * (c.targets > 2)
-            if name == "Conflagrate" and self.dots.get("Immolate") and rng.random() >= min(1.0, c.flag("shadow_and_flame") * 10): self.dots["Immolate"]["remaining"] = 0
+            if name == "Conflagrate" and self.dots.get("Immolate") and rng.random() >= min(1.0, c.flag("shadow_and_flame") * 5): self.dots["Immolate"]["remaining"] = 0
             fof_used = False
             if name == "Ice Lance":
                 b = self.buffs.get("Fingers of Frost")

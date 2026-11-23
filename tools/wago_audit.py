@@ -14,7 +14,7 @@ import hashlib
 import json
 from pathlib import Path
 
-BUILD = "1.60.1.70753"
+BUILD = "1.60.1.71037"
 # spell ID, explicit mappings of model field -> (DB2 table, effect index, column).
 # Whole-spell timing/cost imports are separately opted into below.
 SPELLS = {
@@ -58,7 +58,7 @@ SPELLS = {
     "Corruption": (25311, {"tick": (0, "EffectBasePointsF"), "dot_coeff": (0, "EffectBonusCoefficient"), "ticks": (0, "ticks")}),
     "Curse of Agony": (11713, {"tick": (0, "EffectBasePointsF"), "dot_coeff": (0, "EffectBonusCoefficient"), "ticks": (0, "ticks")},
                        {"caveat": "Client name is Bane of Agony; its ramping tick distribution is modeled as an even split of the same total."}),
-    "Wrack": (1316697, {"tick": (0, "EffectBasePointsF"), "dot_coeff": (0, "EffectBonusCoefficient")}),
+    "Wrack": (1316697, {"tick": (0, "point"), "dot_coeff": (0, "EffectBonusCoefficient")}),
     "Rain of Fire": (1282385, {"tick": (0, "point"), "coeff": (0, "EffectBonusCoefficient")}, {"whole_spell": 11678}),
     "Volley": (1279715, {"tick": (0, "point"), "coeff": (0, "EffectBonusCoefficient")}, {"whole_spell": 14295}),
     "Serpent Sting": (25295, {"tick": (0, "EffectBasePointsF"), "ticks": (0, "ticks")}),

@@ -69,7 +69,7 @@ class WagoDataTests(unittest.TestCase):
             self.assertEqual(len(fetch_csv('TraitDefinition', 'test', {'SpellID': 55}, p)), 1)
 
     def test_provisional_audit_corrections(self):
-        self.assertEqual(ABILITIES['Mutilate']['weapon']['flat'], 67)
+        self.assertEqual(ABILITIES['Mutilate']['weapon']['flat'], 88)  # client 1.60.1.71037
         self.assertEqual(ABILITIES['Primal Bite']['weapon']['flat'], 77)
         self.assertEqual(ABILITIES['Primal Bite']['cost'], 20)
         self.assertEqual((ABILITIES['Spearing Strike']['cost'], ABILITIES['Spearing Strike']['cooldown']), (15, 20))

@@ -493,8 +493,6 @@ class ForeverBlueNoteTests(unittest.TestCase):
         self.assertEqual(fury.mod("dw_hit"), 10)  # Furious Precision 3/3 (client curve 4/7/10); Dual Wield Spec no longer adds hit
         self.assertAlmostEqual(fury.flag("dw_rage"), 0.50)
         self.assertEqual(ABILITIES["Whirlwind"]["weapon"]["hand"], "both")
-        rb = config("warrior-fury", talents={k: v for k, v in fury.talents.items() if k != "105977"})
-        self.assertEqual(fury.actions["Whirlwind"]["cost"], rb.actions["Whirlwind"]["cost"] - 3)  # Raging Blows
         it = iteration("warrior-fury")  # copies: c.mh/c.oh are the shared catalog items for non-form specs
         it.c.mh = {**it.c.mh, "weaponDamageMin": 100.0, "weaponDamageMax": 100.0}
         it.c.oh = {**it.c.oh, "weaponDamageMin": 100.0, "weaponDamageMax": 100.0}

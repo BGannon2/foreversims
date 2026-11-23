@@ -1114,8 +1114,8 @@ impl<'a> Iteration<'a> {
         if c.flag("expose_prey") != 0.0 && self.rng.random() < c.flag("expose_prey") {
             self.add_buff("Mongoose Bite Ready", 5.0, Buff::default());
         }
-        if c.flag("maelstrom_weapon") != 0.0 && !is_extra && self.rng.random() < 0.40 {
-            // doubled in the Nov 3 notes
+        // Maelstrom Weapon (client 1.60.1.71037, spell 408498): 6/7/8/9/10 procs per minute by rank.
+        if c.flag("maelstrom_weapon") != 0.0 && !is_extra && self.rng.random() < speed * (5.0 + c.flag("maelstrom_weapon")) / 60.0 {
             self.add_buff("Maelstrom Weapon", 30.0, Buff { stacks_max: Some(5), ..Default::default() });
         }
         if self.flurry > 0 && white {
@@ -1760,7 +1760,7 @@ impl<'a> Iteration<'a> {
         if name == "Lightning Bolt" {
             let stacks = self.buffs.get("Maelstrom Weapon").filter(|b| b.until > self.t).map_or(0, |b| b.stacks);
             if stacks > 0 {
-                let reduction = (c.flag("maelstrom_weapon") * stacks as f64).min(1.0);
+                let reduction = (0.20 * stacks as f64).min(1.0); // 20% per stack (spell 408505)
                 cast *= (1.0 - reduction).max(0.0);
                 cost *= (1.0 - reduction).max(0.0);
                 self.buffs.shift_remove("Maelstrom Weapon");
@@ -2128,7 +2128,7 @@ impl<'a> Iteration<'a> {
                 base *= 1.0 + bounce * ((c.targets > 1) as i32 as f64) + bounce * bounce * ((c.targets > 2) as i32 as f64);
             }
             if name == "Conflagrate" {
-                let preserve = (c.flag("shadow_and_flame") * 10.0).min(1.0);
+                let preserve = (c.flag("shadow_and_flame") * 5.0).min(1.0);
                 if self.rng.random() >= preserve {
                     if let Some(d) = self.dots.get_mut("Immolate") {
                         d.remaining = 0;
