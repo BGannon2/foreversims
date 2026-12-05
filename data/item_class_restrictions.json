@@ -1,5 +1,5 @@
 {
- "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.70753",
+ "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71309",
  "field": "ItemSparse.AllowableClass",
  "tooltip_fallback": 162,
  "items": {
@@ -3476,6 +3476,7 @@
   ]
  },
  "limit_categories": {
+  "19325": 722,
   "20071": 716,
   "20072": 716,
   "21115": 716,
@@ -3495,6 +3496,7 @@
   "21208": 475,
   "21209": 475,
   "21210": 475,
+  "21563": 722,
   "272437": 707,
   "272438": 707,
   "272439": 707,

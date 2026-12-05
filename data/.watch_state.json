@@ -1,10 +1,10 @@
 {
-  "live_build": "1.60.1.70753",
-  "beta_build": "1.60.1.70532",
+  "live_build": "1.60.1.71309",
+  "beta_build": "1.60.1.71091",
   "foreverchanges": {
-    "build": "1.60.1.70753",
-    "new_items": "5,868",
-    "changed_items": "4,734",
-    "talents_changed": "761"
+    "build": null,
+    "new_items": "6,410",
+    "changed_items": "5,396",
+    "talents_changed": "768"
   }
 }
